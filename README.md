@@ -31,7 +31,8 @@ Soy Juan, desarrollador de software. Trabajo con **C#**, **JavaScript** y **Lua*
 - 🧠 Socio de [**CoffeeProjects**](https://coffeeprojects.es/) junto a [@Dieguito005](https://github.com/Dieguito005) y [@eriksanchez23](https://github.com/eriksanchez23) — estudio de desarrollo a medida.
 - 🚀 Actualmente también metido en **GTAHUB.gg** — disponible para proyectos freelance.
 - 🛠️ Experiencia en **C# / .NET** aplicada en proyectos privados y freelance.
-- 🎮 Veterano del ecosistema **FiveM**: mods, sistemas optimizados y backend de servidor.
+- 🎮 Veterano del ecosistema **FiveM**: scripts, sistemas optimizados y backend de servidor.
+- 🏘️ También hago mapas para FiveM con **Blender**, junto a 5dajoint.
 - 🖥️ Infraestructura **Linux**, **Proxmox**, **Nginx** y **Docker**.
 - 💬 Pregúntame sobre FiveM, APIs, backend o C#.
 
@@ -84,6 +85,7 @@ const juan = {
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=cfx&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Rider](https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -98,20 +100,44 @@ const juan = {
 <tr>
 <td width="50%" valign="top">
 
+### 🏘️ [Mapas de Jamestown](https://mapdata.nekix.lol/)
+
+**Jamestown Mid** y **Jamestown High**, dos manzanas para FiveM inspiradas en Los Ángeles. Encajan con Davis Courts, el mapa de 5dajoint.
+
+`Blender` `FiveM` `Mapeado`
+
+**[Ver los mapas →](https://mapdata.nekix.lol/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔧 [nek_chopshop](https://github.com/TtvNekix/nek_chopshop)
+
+Trabajo de **desguace para FiveM**. Funciona en ESX, QBCore y Qbox, y el servidor valida cada paso. Disponible en 10 idiomas.
+
+`Lua` `SQL` `NUI`
+
+**[Ver repo →](https://github.com/TtvNekix/nek_chopshop)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### ☕ [CoffeeProjects](https://coffeeprojects.es/)
 
 **Estudio de desarrollo a medida** con [@Dieguito005](https://github.com/Dieguito005) y [@eriksanchez23](https://github.com/eriksanchez23).
 
 Un equipo de tres españoles que convertimos cafés en webs, tiendas, mods de FiveM, juegos de Roblox y apps móviles.
 
-`Node.js` `Stripe` `WordPress`
+`Next.js` `Astro` `Node.js`
 
 **[Visitar landing →](https://coffeeprojects.es/)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🏆 [OpenLeagueManager](https://github.com/OpenLeagueManager/OLManager) ★ 90
+### 🏆 [OpenLeagueManager](https://github.com/OpenLeagueManager/OLManager) ★ 86
 
 Plataforma de gestión de ligas e-sports. Participación en el proyecto open-source con reportes de bugs y seguimiento de issues.
 
@@ -163,16 +189,42 @@ Juego multijugador de deducción social en tiempo real. Encuentra al impostor an
 
 `React` `Vite` `WebSocket` `IA`
 
+**[Jugar →](https://impostor.nekix.lol)**
+
 </td>
 <td width="50%" valign="top">
 
 ### ☕ [coffeeprojects.es](https://coffeeprojects.es)
 
-Web del estudio de desarrollo freelance del que somos socios [@Dieguito005](https://github.com/Dieguito005), [@eriksanchez23](https://github.com/eriksanchez23) y yo. Landing, servicios, equipo y presupuesto online — todo custom.
+Web del estudio de desarrollo freelance del que somos socios [@Dieguito005](https://github.com/Dieguito005), [@eriksanchez23](https://github.com/eriksanchez23) y yo. En tres idiomas, con panel de gestión propio, animaciones y SEO técnico.
 
-`HTML` `CSS` `JavaScript` `SEO`
+`Next.js` `Payload CMS` `GSAP` `Three.js`
 
 **[Visitar →](https://coffeeprojects.es)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗺️ [mapdata.nekix.lol](https://mapdata.nekix.lol/)
+
+Marcas los mapas que tienes y descargas un único archivo que hace que funcionen juntos en tu servidor de FiveM. En 8 idiomas.
+
+`Herramienta propia` `FiveM`
+
+**[Abrir →](https://mapdata.nekix.lol/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🏪 [Webs de clientes](https://coffeeprojects.es/proyectos)
+
+Lo último de CoffeeProjects: **Top Casas Inmobiliaria**, **Nooré Club** y **Don Panini**.
+
+`Astro` `Next.js` `TypeScript`
+
+**[Ver proyectos →](https://coffeeprojects.es/proyectos)**
 
 </td>
 </tr>
@@ -254,7 +306,7 @@ Socio desde 2026 · Cartagena, España
 
 <div align="center">
 
-<a href="https://coffeeprojects.es/#contacto">
+<a href="https://coffeeprojects.es/contacto">
   <img src="https://img.shields.io/badge/Pedir_presupuesto-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Contacto"/>
 </a>
 <a href="mailto:contact@coffeeprojects.es">
