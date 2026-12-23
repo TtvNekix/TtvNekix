@@ -318,7 +318,7 @@ Socio desde 2026 · Cartagena, España
 <a href="https://github.com/TtvNekix">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://discord.com/users/ttvnekix">
+<a href="https://discord.com/users/677908352877199438">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 
